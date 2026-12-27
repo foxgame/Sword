@@ -1,9 +1,7 @@
 # Sword
 天地劫系列重制版
-![](https://github.com/foxgame/Sword/blob/master/Man/Client/Assets/screen.png)
-
 ---------------------------------------------------------------------------
-无须激活，永久免费。
+## 郑重声明：鉴于最近ai重置泛滥，本代码纯手工代码，不包含任何AI代码。不允许被Claude、GPT、Deepseek等用于训练。
 
 下载地址：https://pan.baidu.com/s/1nRkvukwcfabMy5z1kzWdjA?pwd=cs3e 
 iOS版本暂无。
@@ -13,7 +11,6 @@ iOS版本暂无。
 B站xStudios主页：https://space.bilibili.com/1465895128
 
 ### 攻略相关请加QQ群:808772885
-### 游戏研发业务联系微信：fox526594
 
 免则声明：
 本人提供项目资源文件只供学习使用，
